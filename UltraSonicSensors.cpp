@@ -1,20 +1,20 @@
 #include "UltraSonicSensors.h"
 
 static float duration[2] = {0,0};
-static float distance[2] = {0,0}; // DECLARE DURATION AND DISTANCE
+static float distance[2] = {0,0}; //Declare Duration and Distance
 
-
+//Bools to see if theres a car in two different spots
 bool isCarParkedinFirstSpot, isCarParkedinSecondSpot = 0;
 
 
 void initUltraSonicSensors()
 {
 
-  pinMode(trigPinOne,OUTPUT); // ASSIGN trigPin AS AN OUPUT
-pinMode(echoPinOne,INPUT); // ASSIGN echoPin AS AN INPUT
+  pinMode(trigPinOne,OUTPUT); // Assign trigPin As An Output
+  pinMode(echoPinOne,INPUT); // Assign echoPin As An Input
 
-  pinMode(trigPinTwo,OUTPUT); // ASSIGN trigPin AS AN OUPUT
-pinMode(echoPinTwo,INPUT); // ASSIGN echoPin AS AN INPUT
+  pinMode(trigPinTwo,OUTPUT); // Assign trigPin As An Output
+  pinMode(echoPinTwo,INPUT); // Assign echoPin As An Input
 
 }
 

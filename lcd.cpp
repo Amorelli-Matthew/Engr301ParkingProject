@@ -5,8 +5,11 @@
 
 LiquidCrystal_I2C lcd(0x27, 16, 2);
 
+//holds Parking spaces status
 const char *status;
 
+
+//init lcd display on boot
 void initLCDDisplay()
 {
   lcd.init();
@@ -18,8 +21,11 @@ void initLCDDisplay()
   lcd.clear();
 }
 
+
+
 void DisplayDistanceOnToLCDScreen(float distance[], float duration[])
 {
+  //detect if an car is within a ultrasonic sensor and then store it within two bools
   bool spot1Taken = (distance[0] >= MINDISTANCE && distance[0] <= MAXDISTANCE);
   bool spot2Taken = (distance[1] >= MINDISTANCE && distance[1] <= MAXDISTANCE);
 
